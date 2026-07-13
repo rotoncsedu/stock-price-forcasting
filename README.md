@@ -15,7 +15,11 @@ A Streamlit web app that visualizes historical stock data and forecasts future p
 - **Downloadable results** — export the forecast table as a CSV
 - **Clean, tabbed UI** — historical data, forecast, and summary views organized into separate tabs
 
+## Demo
 
+![Historical data view](screenshots/historical.png)
+![Forcast data view](screenshots/forcast.png)
+![Summary Report](screenshots/summary.png)
 ## Supported Stocks
 
 AAPL, GOOGL, MSFT, TSLA, AMZN, META, NFLX, NVDA
