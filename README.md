@@ -17,8 +17,10 @@ A Streamlit web app that visualizes historical stock data and forecasts future p
 
 ## Demo
 
-![Historical data view](screenshots/historical.png)
+![Historical data view](screenshots/historical_data.png)
+
 ![Forcast data view](screenshots/forcast.png)
+
 ![Summary Report](screenshots/summary.png)
 ## Supported Stocks
 
