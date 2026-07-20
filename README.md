@@ -54,8 +54,6 @@ prophet
 plotly
 ```
 
-Save the above as `requirements.txt` in the project root.
-
 > **Note:** `prophet` depends on `pystan`/`cmdstanpy` and may take a few minutes to install. On Windows, installing via `conda` (`conda install -c conda-forge prophet`) is often more reliable than pip.
 
 ## How It Works
